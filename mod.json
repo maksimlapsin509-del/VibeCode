@@ -1,0 +1,23 @@
+{
+	"geode": "6.2.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "aapm4n.vibecode",
+	"name": "VibeCode",
+	"version": "v14.88.0",
+	"developer": "aapm4n - vibecode",
+	"description": "VibeCode cheat menu with an animated neon GUI. Cheats: Speedhack, Noclip, Auto Coins, Verify Hack. Settings: Auto Retry, Freeze Attempts, Hide Player, RGB Player, Hitboxes, Show FPS, GUI Animations, Instant Win.",
+	"dependencies": {
+		"geode.node-ids": ">=v1.23.3"
+	},
+	"tags": [
+		"cheat",
+		"gameplay",
+		"interface",
+		"utility"
+	]
+}
